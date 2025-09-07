@@ -1,0 +1,2 @@
+DATABASE = 'database.db'
+TOKEN = '6562239435:AAE7Wnyoy_LAWzATdts_DPwfDFQ4ivB1qR0'
